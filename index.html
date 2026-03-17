@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Smart Study Assistant</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- PDF.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>AI Smart Study Assistant</h1>
+
+<video id="video" autoplay playsinline muted></video>
+
+<br><br>
+
+<button onclick="startCamera()">Start Camera</button>
+<button onclick="analyze()">Analyze</button>
+
+<br><br>
+
+<h2 id="emotion">Emotion: --</h2>
+
+<p>Stress Level: <span id="stress">--</span></p>
+<p>Energy Level: <span id="energy">--</span></p>
+<p>Focus Level: <span id="focus">--</span></p>
+
+<h3 id="studyPlan"></h3>
+
+<!-- PDF Upload -->
+<h3>Upload Study Material</h3>
+<input type="file" id="pdfFile" accept="application/pdf">
+<p id="pdfResult"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
